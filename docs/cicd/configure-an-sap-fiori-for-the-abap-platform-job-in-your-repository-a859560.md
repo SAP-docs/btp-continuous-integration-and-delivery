@@ -381,7 +381,7 @@ Execute additional test scripts from your `package.json` file.
 
 <!-- task\_v5j\_c5p\_ybc -->
 
-#### Configure the Additional Unit Tests Stage
+### Configure the Additional Unit Tests Stage
 
 Before running the Additional Unit Tests stage in your job, add the Karma test configuration to your project.
 
