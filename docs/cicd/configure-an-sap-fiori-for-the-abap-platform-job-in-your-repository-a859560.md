@@ -381,7 +381,7 @@ Execute additional test scripts from your `package.json` file.
 
 <!-- task\_v5j\_c5p\_ybc -->
 
-#### Configure the Additional Unit Tests Stage
+### Configure the Additional Unit Tests Stage
 
 Before running the Additional Unit Tests stage in your job, add the Karma test configuration to your project.
 
@@ -679,7 +679,7 @@ In the `.pipeline/config.yml` file in your repository, add the following configu
 >     runScripts: 
 >       - "test"                                                                                  # list of script names in your package.json file to be executed
 > 
-> # Complaince stage steps 
+> # Compliance stage steps 
 >   sonarExecuteScan:
 >     serverUrl: "<SONARQUBE SERVER URL>"                                                         # "https://sonarcloud.io" for SonarCloud and custom URL to your internet-facing SonarQube server for SonarQube
 >     organization: "<SONARCLOUD ORGANIZATION>"                                                   # only relevant for the SonarCloud configuration mode
@@ -693,7 +693,7 @@ In the `.pipeline/config.yml` file in your repository, add the following configu
 >     abapPackage: "<ABAP PACKAGE NAME>"                                                          # the name of the ABAP package you want to upload your application to
 >     applicationName: "<NAME>"                                                                   # the name of your application
 >     applicationDescription: "<DESCRIPTION>"                                                     # a description for your application
->     transportRequestId: "<TRNSPORT REQUEST ID>"                                                 # the transport request ID of an open CTS+ transport in your ABAP system
+>     transportRequestId: "<TRANSPORT REQUEST ID>"                                                 # the transport request ID of an open CTS+ transport in your ABAP system
 > ```
 
 **Details of the Steps Configuration**
@@ -861,7 +861,7 @@ Depending on your configuration, your complete `.pipeline/config.yml` file shoul
 >     runScripts: 
 >       - "test"                                                                                  # list of script names in your package.json file to be executed
 > 
-> # Complaince stage steps 
+> # Compliance stage steps 
 >   sonarExecuteScan:
 >     serverUrl: "<SONARQUBE SERVER URL>"                                                         # "https://sonarcloud.io" for SonarCloud and custom URL to your internet-facing SonarQube server for SonarQube
 >     organization: "<SONARCLOUD ORGANIZATION>"                                                   # only relevant for the SonarCloud configuration mode
@@ -875,6 +875,6 @@ Depending on your configuration, your complete `.pipeline/config.yml` file shoul
 >     abapPackage: "<ABAP PACKAGE NAME>"                                                          # the name of the ABAP package you want to upload your application to
 >     applicationName: "<NAME>"                                                                   # the name of your application
 >     applicationDescription: "<DESCRIPTION>"                                                     # a description for your application
->     transportRequestId: "<TRNSPORT REQUEST ID>"                                                 # the transport request ID of an open CTS+ transport in your ABAP system
+>     transportRequestId: "<TRANSPORT REQUEST ID>"                                                 # the transport request ID of an open CTS+ transport in your ABAP system
 > ```
 
